@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Polok | Spider-Style Portfolio</title>
+  <meta name="description" content="Spider-Man themed portfolio website" />
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Background: subtle comic dots -->
+  <div class="halftone" aria-hidden="true"></div>
+
+  <!-- Top Nav -->
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Go to top">
+      <span class="brandMark" aria-hidden="true">🕷️</span>
+      <span class="brandText">POL<span class="accent">OK</span></span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#about" class="navLink">About</a>
+      <a href="#skills" class="navLink">Skills</a>
+      <a href="#projects" class="navLink">Projects</a>
+      <a href="#services" class="navLink">Services</a>
+      <a href="#contact" class="navLink navCTA">Hire Me</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile drawer -->
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawerHead">
+      <div class="drawerTitle">Menu</div>
+      <button class="drawerClose" id="drawerClose" aria-label="Close menu">✕</button>
+    </div>
+    <a href="#about" class="drawerLink">About</a>
+    <a href="#skills" class="drawerLink">Skills</a>
+    <a href="#projects" class="drawerLink">Projects</a>
+    <a href="#services" class="drawerLink">Services</a>
+    <a href="#contact" class="drawerLink drawerCTA">Hire Me</a>
+  </aside>
+
+  <main id="home">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="heroGrid">
+        <div class="heroCopy reveal">
+          <div class="badge">
+            <span class="pulseDot" aria-hidden="true"></span>
+            Full-Stack Web Developer
+          </div>
+
+          <h1 class="heroTitle">
+            I build <span class="accent">fast</span>, <span class="accent2">clean</span> & scalable web apps.
+          </h1>
+
+          <p class="heroSub">
+            React • Node.js • MongoDB • APIs • UI/UX
+            <br />
+            Dhaka, Bangladesh
+          </p>
+
+          <div class="heroBtns">
+            <a class="btn primary" href="#projects">See Projects</a>
+            <a class="btn ghost" href="#contact">Contact</a>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="statNum">⚡</div>
+              <div class="statText">Performance-first</div>
+            </div>
+            <div class="stat">
+              <div class="statNum">🧩</div>
+              <div class="statText">Component-based UI</div>
+            </div>
+            <div class="stat">
+              <div class="statNum">🕸️</div>
+              <div class="statText">Spider-style branding</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="heroArt reveal">
+          <!-- Web SVG -->
+          <svg class="web" viewBox="0 0 600 600" aria-hidden="true">
+            <defs>
+              <radialGradient id="g" cx="50%" cy="45%" r="70%">
+                <stop offset="0%" stop-color="rgba(255,255,255,.18)"/>
+                <stop offset="60%" stop-color="rgba(255,255,255,.06)"/>
+                <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+              </radialGradient>
+            </defs>
+            <circle cx="300" cy="280" r="230" fill="url(#g)"/>
+            <!-- Rings -->
+            <g class="webRings">
+              <circle cx="300" cy="280" r="70"/>
+              <circle cx="300" cy="280" r="110"/>
+              <circle cx="300" cy="280" r="150"/>
+              <circle cx="300" cy="280" r="190"/>
+              <circle cx="300" cy="280" r="230"/>
+            </g>
+            <!-- Radials -->
+            <g class="webRadials">
+              <line x1="300" y1="50"  x2="300" y2="510"/>
+              <line x1="120" y1="120" x2="480" y2="440"/>
+              <line x1="70"  y1="280" x2="530" y2="280"/>
+              <line x1="120" y1="440" x2="480" y2="120"/>
+              <line x1="200" y1="70"  x2="400" y2="490"/>
+              <line x1="200" y1="490" x2="400" y2="70"/>
+            </g>
+          </svg>
+
+          <!-- “Spidey” avatar card -->
+          <div class="avatarCard">
+            <div class="avatarFrame">
+              <!-- Replace this file later with your spidey-edited photo -->
+              <img src="assets/me-spidey.png" alt="Polok Spider-style portrait" />
+              <div class="scan" aria-hidden="true"></div>
+            </div>
+
+            <div class="avatarMeta">
+              <div class="nameLine">
+                <span class="name">Hasibul Polok</span>
+                <span class="tag">AKA “Polok”</span>
+              </div>
+              <div class="role">Full-Stack Developer</div>
+              <div class="metaRow">
+                <a class="miniLink" href="#contact">Email</a>
+                <span class="dot" aria-hidden="true">•</span>
+                <a class="miniLink" href="#projects">Work</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Swinging spider -->
+          <div class="spider" aria-hidden="true">
+            <div class="thread"></div>
+            <div class="body">
+              <span class="eye e1"></span>
+              <span class="eye e2"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- floating sparks -->
+      <div class="sparks" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container reveal">
+        <h2 class="sectionTitle">About</h2>
+        <p class="sectionLead">
+          I’m Polok — a full-stack developer focused on building modern web experiences with clean UX,
+          strong performance, and production-ready architecture.
+        </p>
+
+        <div class="cards">
+          <article class="card">
+            <h3>What I do</h3>
+            <p>Front-end apps (React), back-end APIs (Node), databases, auth, dashboards, and deployment.</p>
+          </article>
+          <article class="card">
+            <h3>How I work</h3>
+            <p>Component design, reusable patterns, clean state management, fast iterations, strong testing mindset.</p>
+          </article>
+          <article class="card">
+            <h3>What you get</h3>
+            <p>Beautiful UI + solid engineering: performance, SEO, accessibility, and maintainability.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container reveal">
+        <h2 class="sectionTitle">Skills</h2>
+
+        <div class="pillGrid">
+          <span class="pill">React</span>
+          <span class="pill">Next.js</span>
+          <span class="pill">TypeScript</span>
+          <span class="pill">Node.js</span>
+          <span class="pill">Express</span>
+          <span class="pill">MongoDB</span>
+          <span class="pill">REST / APIs</span>
+          <span class="pill">JWT Auth</span>
+          <span class="pill">UI/UX</span>
+          <span class="pill">Git / GitHub</span>
+          <span class="pill">Deployment</span>
+          <span class="pill">Performance</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS + CAROUSEL -->
+    <section class="section" id="projects">
+      <div class="container reveal">
+        <div class="sectionRow">
+          <h2 class="sectionTitle">Projects</h2>
+          <div class="carouselControls">
+            <button class="iconBtn" id="prevBtn" aria-label="Previous project">‹</button>
+            <button class="iconBtn" id="nextBtn" aria-label="Next project">›</button>
+          </div>
+        </div>
+
+        <div class="carousel" id="carousel" aria-roledescription="carousel">
+          <div class="track" id="track">
+            <!-- Slide 1 -->
+            <article class="slide">
+              <div class="slideTop">
+                <div class="slideBadge">Featured</div>
+                <h3 class="slideTitle">Spider Dashboard</h3>
+                <p class="slideText">
+                  Admin dashboard with auth, charts, and responsive layout. Optimized routing and caching.
+                </p>
+              </div>
+              <div class="slideBottom">
+                <div class="chips">
+                  <span>React</span><span>Node</span><span>MongoDB</span>
+                </div>
+                <div class="slideLinks">
+                  <a class="link" href="#" target="_blank" rel="noreferrer">Live</a>
+                  <a class="link" href="#" target="_blank" rel="noreferrer">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 2 -->
+            <article class="slide">
+              <div class="slideTop">
+                <div class="slideBadge">Case Study</div>
+                <h3 class="slideTitle">E-Commerce Web</h3>
+                <p class="slideText">
+                  Product search, cart, checkout flow, and admin panel with role-based access control.
+                </p>
+              </div>
+              <div class="slideBottom">
+                <div class="chips">
+                  <span>Next.js</span><span>Stripe</span><span>DB</span>
+                </div>
+                <div class="slideLinks">
+                  <a class="link" href="#" target="_blank" rel="noreferrer">Live</a>
+                  <a class="link" href="#" target="_blank" rel="noreferrer">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 3 -->
+            <article class="slide">
+              <div class="slideTop">
+                <div class="slideBadge">API</div>
+                <h3 class="slideTitle">Auth + API Starter</h3>
+                <p class="slideText">
+                  Secure JWT auth, refresh tokens, rate limiting, validation, and clean architecture.
+                </p>
+              </div>
+              <div class="slideBottom">
+                <div class="chips">
+                  <span>Express</span><span>JWT</span><span>Security</span>
+                </div>
+                <div class="slideLinks">
+                  <a class="link" href="#" target="_blank" rel="noreferrer">Docs</a>
+                  <a class="link" href="#" target="_blank" rel="noreferrer">Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="carouselDots" id="dots" aria-label="Carousel pagination"></div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container reveal">
+        <h2 class="sectionTitle">Services</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Portfolio / Business Website</h3>
+            <p>Fast, responsive, SEO-friendly website with clean UI and animations.</p>
+          </article>
+          <article class="card">
+            <h3>Full-Stack Web App</h3>
+            <p>Auth, dashboards, APIs, database, admin panel—production-ready.</p>
+          </article>
+          <article class="card">
+            <h3>Fix & Optimize</h3>
+            <p>Improve performance, UX, accessibility, and codebase maintainability.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container reveal">
+        <h2 class="sectionTitle">Contact</h2>
+        <p class="sectionLead">
+          Want a web app that feels like it swings? Send a message.
+        </p>
+
+        <form class="contactForm" id="contactForm">
+          <div class="fieldRow">
+            <label class="field">
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" placeholder="your@email.com" required />
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Message</span>
+            <textarea name="message" rows="5" placeholder="Tell me what you want to build…" required></textarea>
+          </label>
+
+          <button class="btn primary" type="submit">Send</button>
+          <p class="formNote" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footerRow">
+          <span>© <span id="year"></span> Polok</span>
+          <span class="footerSep">•</span>
+          <span>Built with 🕸️ vibes</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
